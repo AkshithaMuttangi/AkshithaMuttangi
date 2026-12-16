@@ -153,7 +153,7 @@ An AI-powered educational application that helps learners understand concepts th
 
 - **Nexus AI Quiz** - Secured **Rank 214** among 20,000+ participants in a competition evaluating CS fundamentals and AI principles.
 - **College Technical Event** - Received an **Honourable Mention (Top 4)** for VeloSync.
-- **Academic Excellence** - Maintaining a CGPA of 8.63 in B.Tech Computer Science and Engineering at ABV-IIITM Gwalior.
+- **Academic Excellence** - Maintaining a CGPA of 8.54 in B.Tech Computer Science and Engineering at ABV-IIITM Gwalior.
 
 ---
 
